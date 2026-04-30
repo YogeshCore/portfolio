@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Portfolio of Yogesh Ahirwar – MCA Student, Full Stack Developer & ML Enthusiast from India." />
+  <title>Yogesh Ahirwar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="dark-theme">
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Yogesh<span>.</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home"      class="nav-link active" id="nav-home">Home</a>
+      <a href="#about"     class="nav-link"         id="nav-about">About</a>
+      <a href="#skills"    class="nav-link"         id="nav-skills">Skills</a>
+      <a href="#projects"  class="nav-link"         id="nav-projects">Projects</a>
+      <a href="#education" class="nav-link"         id="nav-education">Education</a>
+      <a href="#contact"   class="nav-link"         id="nav-contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+        <i class="fas fa-moon" id="theme-icon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, It's Me</p>
+        <h1 class="hero-name">Yogesh Ahirwar</h1>
+        <h2 class="hero-role">And I'm a <span id="typed-text"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">
+          Passionate MCA student &amp; developer who loves building intelligent, scalable systems —
+          from IoT-powered security platforms to ML-driven web apps.
+        </p>
+        <div class="hero-socials">
+          <a href="https://github.com/YogeshCore" target="_blank" class="social-icon" id="social-github"    aria-label="GitHub">   <i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/Yogesh-ahirwar" target="_blank" class="social-icon" id="social-linkedin"  aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:yogesh.ahirwaaar@gmail.com"       class="social-icon" id="social-email"    aria-label="Email">   <i class="fas fa-envelope"></i></a>
+        </div>
+        <div class="hero-btns">
+          <a href="mailto:yogesh.ahirwaaar@gmail.com" class="btn btn-primary"  id="btn-hire">Hire Me</a>
+          <a href="#projects"                          class="btn btn-outline"  id="btn-projects">View Projects</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-wrapper">
+          <div class="glow-ring"></div>
+          <img src="assets/profile.png" alt="Yogesh Ahirwar" id="profile-img"
+               onerror="this.style.display='none'; document.getElementById('profile-initials').style.display='flex'"/>
+          <div class="profile-initials" id="profile-initials">YA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section class="section about" id="about">
+    <div class="section-header reveal">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-graphic reveal">
+        <div class="orbit-wrapper">
+          <div class="orbit-center"><i class="fas fa-code"></i></div>
+          <div class="orbit orbit-1"><div class="orbit-dot"><i class="fab fa-python"></i></div></div>
+          <div class="orbit orbit-2"><div class="orbit-dot"><i class="fas fa-brain"></i></div></div>
+          <div class="orbit orbit-3"><div class="orbit-dot"><i class="fas fa-database"></i></div></div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <h3>Full Stack Developer &amp; <span>ML Enthusiast</span></h3>
+        <p>
+          I'm Yogesh, a dedicated MCA student at IGNTU with a strong foundation in computer science.
+          I love crafting full-stack web applications, diving into machine learning, and solving real-world problems through code.
+        </p>
+        <p>
+          My recent project — <strong>Campus Guard</strong> — is an IoT-based campus security system
+          integrating RFID authentication, AI-powered camera detection, and a real-time React dashboard.
+        </p>
+        <div class="about-info">
+          <div class="info-item"><span>Name:</span>     Yogesh Ahirwar</div>
+          <div class="info-item"><span>Email:</span>    yogesh.ahirwaaar@gmail.com</div>
+          <div class="info-item"><span>Degree:</span>   MCA (Pursuing)</div>
+          <div class="info-item"><span>Location:</span> Amarkantak, M.P.</div>
+          <div class="info-item"><span>GitHub:</span>   YogeshCore</div>
+          <div class="info-item"><span>Status:</span>   Open to Opportunities</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section class="section skills" id="skills">
+    <div class="section-header reveal">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skills-col reveal">
+        <h3>Languages &amp; Backend</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>Python</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Flask / Django</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>JavaScript / Node.js</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>MySQL / MongoDB</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>REST APIs / Socket.IO</span><span>84%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="84"></div></div>
+        </div>
+      </div>
+      <div class="skills-col reveal">
+        <h3>Frontend &amp; Data Science</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>React.js / HTML / CSS</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Machine Learning</span><span>83%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>NLP / Text Classification</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Computer Vision / OpenCV</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Git / Docker / IoT (ESP8266)</span><span>76%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="76"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section class="section projects" id="projects">
+    <div class="section-header reveal">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="section-line"></div>
+      <p class="section-subtitle reveal">Real-world projects from my GitHub</p>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Secure Campus -->
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>Secure Campus (Campus Guard)</h3>
+        <p>
+          An IoT-based smart campus security system featuring RFID gate authentication,
+          AI-powered CCTV detection, real-time alerts, and a centralized React dashboard.
+        </p>
+        <div class="project-tags">
+          <span>Flask</span><span>React</span><span>Socket.IO</span>
+          <span>IoT</span><span>ESP8266</span><span>JavaScript</span>
+        </div>
+        <a href="https://github.com/YogeshCore/Secure-Campus-git" target="_blank" class="btn btn-sm" id="proj-campus">
+          View on GitHub <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <!-- SMS Spam App -->
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fas fa-filter"></i></div>
+        <h3>SMS Spam Classifier</h3>
+        <p>
+          A machine learning–powered SMS spam detection app built with NLP techniques —
+          TF-IDF vectorization and Naive Bayes classifier — deployed as an interactive web app.
+        </p>
+        <div class="project-tags">
+          <span>Python</span><span>NLP</span><span>Scikit-learn</span>
+          <span>Streamlit</span><span>Jupyter</span>
+        </div>
+        <a href="https://github.com/YogeshCore/SMS-Spam-app" target="_blank" class="btn btn-sm" id="proj-sms">
+          View on GitHub <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <!-- Portfolio Site -->
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fas fa-globe"></i></div>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          This portfolio — a fully responsive personal website with dark/light theme toggle,
+          typing animation, scroll-reveal effects, animated skill bars, and 3D card tilt.
+        </p>
+        <div class="project-tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+        </div>
+        <a href="https://github.com/YogeshCore" target="_blank" class="btn btn-sm" id="proj-portfolio">
+          View on GitHub <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+    </div>
+    <div class="view-all-wrap reveal">
+      <a href="https://github.com/YogeshCore" target="_blank" class="btn btn-outline" id="btn-all-repos">
+        <i class="fab fa-github"></i> View All Repos
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <section class="section education" id="education">
+    <div class="section-header reveal">
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-timeline">
+
+      <div class="edu-item reveal">
+        <div class="edu-dot"><i class="fas fa-graduation-cap"></i></div>
+        <div class="edu-card">
+          <div class="edu-badge">Current</div>
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p class="edu-inst"><i class="fas fa-university"></i> Indira Gandhi National Tribal University (IGNTU)</p>
+          <p class="edu-loc"><i class="fas fa-map-marker-alt"></i> Amarkantak, Madhya Pradesh</p>
+          <p class="edu-year"><i class="fas fa-calendar-alt"></i> 2024 – 2026</p>
+          <p class="edu-cgpa"><i class="fas fa-star"></i> CGPA: <strong>8.6</strong> <span>(till 3rd Sem)</span></p>
+        </div>
+      </div>
+
+      <div class="edu-item reveal">
+        <div class="edu-dot"><i class="fas fa-graduation-cap"></i></div>
+        <div class="edu-card">
+          <h3>Bachelor of Computer Science (Hons)</h3>
+          <p class="edu-inst"><i class="fas fa-university"></i> Guru Ghasidas Vishwavidyalaya (GGV)</p>
+          <p class="edu-loc"><i class="fas fa-map-marker-alt"></i> Bilaspur, Chhattisgarh</p>
+          <p class="edu-year"><i class="fas fa-calendar-alt"></i> 2021 – 2024</p>
+          <p class="edu-cgpa"><i class="fas fa-star"></i> CGPA: <strong>6.68</strong></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="section contact" id="contact">
+    <div class="section-header reveal">
+      <h2 class="section-title">Connect <span>With Me</span></h2>
+      <div class="section-line"></div>
+      <p class="section-subtitle reveal">Feel free to reach out for collaborations, opportunities, or just a chat!</p>
+    </div>
+    <div class="contact-grid">
+
+      <a href="https://linkedin.com/in/Yogesh-ahirwar" target="_blank" class="contact-card reveal" id="contact-linkedin">
+        <div class="contact-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+        <h3>LinkedIn</h3>
+        <p>Yogesh Ahirwar</p>
+      </a>
+
+      <a href="https://github.com/YogeshCore" target="_blank" class="contact-card reveal" id="contact-github">
+        <div class="contact-icon github"><i class="fab fa-github"></i></div>
+        <h3>GitHub</h3>
+        <p>YogeshCore</p>
+      </a>
+
+      <a href="mailto:yogesh.ahirwaaar@gmail.com" class="contact-card reveal" id="contact-email">
+        <div class="contact-icon email"><i class="fas fa-envelope"></i></div>
+        <h3>Email</h3>
+        <p>yogesh.ahirwaaar@gmail.com</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; Built with <i class="fas fa-heart"></i> by <span>Yogesh Ahirwar</span></p>
+    <p class="footer-sub">© 2026 All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
